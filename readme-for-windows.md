@@ -27,19 +27,19 @@ project_root/
 
 **วิธีที่ 1: ดาวน์โหลดผ่านเว็บเบราว์เซอร์ (ง่ายที่สุด)**
 
-1. ไปที่ https://github.com/aekanun2020/2025-authenticRAG
+1. ไปที่ https://github.com/aekanun2020/student-2026-authenticRAG
 2. คลิกปุ่มสีเขียว **Code** → เลือก **Download ZIP**
-3. บันทึกไฟล์ `2025-authenticRAG-main.zip` ลงในเครื่อง
+3. บันทึกไฟล์ `student-2026-authenticRAG-main.zip` ลงในเครื่อง
 4. คลิกขวาที่ไฟล์ → เลือก **Extract All...** → เลือกตำแหน่งที่ต้องการ → คลิก **Extract**
-5. เปลี่ยนชื่อโฟลเดอร์จาก `2025-authenticRAG-main` เป็น `authenticRAG` (ถ้าต้องการ)
+5. เปลี่ยนชื่อโฟลเดอร์จาก `student-2026-authenticRAG-main` เป็น `authenticRAG` (ถ้าต้องการ)
 
 **วิธีที่ 2: ใช้ Git (สำหรับผู้ที่มี Git ติดตั้งอยู่แล้ว)**
 
 เปิด Command Prompt แล้วรัน:
 
 ```bash
-git clone https://github.com/aekanun2020/2025-authenticRAG.git
-cd 2025-authenticRAG
+git clone https://github.com/aekanun2020/student-2026-authenticRAG.git
+cd student-2026-authenticRAG
 ```
 
 **หลังจากแตกไฟล์แล้ว** ให้เปิด Command Prompt และเข้าไปในโฟลเดอร์โปรเจกต์:

@@ -123,11 +123,11 @@ class AuthenticSearchRAG:
     def hybrid_search(self, query, k=5, rrf_k=60):
         """ค้นหาแบบ hybrid ด้วย RRF ที่รวมผลจาก sparse และ dense search (เหมือนตัวอย่าง)"""
         # ค้นหาด้วย BM25 (sparse)
-        sparse_results = self.sparse_search(query, k=k*2)
+        sparse_results = self.sparse_search(query, k=k*4)
         print(f"\nSparse search found {len(sparse_results)} results")
 
         # ค้นหาด้วย vector similarity (dense)
-        dense_results = self.dense_search(query, k=k*2)
+        dense_results = self.dense_search(query, k=k*4)
         print(f"Dense search found {len(dense_results)} results")
 
         # ใช้ RRF ผสมผลลัพธ์

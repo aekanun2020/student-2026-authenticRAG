@@ -54,14 +54,14 @@ export OPENROUTER_API_KEY='your_api_key_here'
 python authenticRAG.py
 ```
 
-หากต้องการปรับแต่งโค้ด อ่านต่อที่: https://github.com/aekanun2020/2025-authenticRAG/blob/main/lab1-readme-from-text-to-vectordb.md
+หากต้องการปรับแต่งโค้ด อ่านต่อที่: https://github.com/aekanun2020/student-2026-authenticRAG/blob/main/lab1-readme-from-text-to-vectordb.md
 
 ```bash
 # 7. การถาม ค้นหา วิเคราะห์ และสรุป
 python onlysearchAuthenticRAG.py
 ```
 
-อ่านต่อที่: https://github.com/aekanun2020/2025-authenticRAG/blob/main/lab2-readme-from-vectordb-to-final-answer.md
+อ่านต่อที่: https://github.com/aekanun2020/student-2026-authenticRAG/blob/main/lab2-readme-from-vectordb-to-final-answer.md
 
 ```bash
 # 8. ปัญหา error เกี่ยวกับ langchain ลองแก้ไขด้วย:

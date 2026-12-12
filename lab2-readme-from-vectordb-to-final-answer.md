@@ -108,8 +108,8 @@ def dense_search(self, query, k=10):
 ```python
 def hybrid_search(self, query, k=5, rrf_k=60):
     # 1. ค้นหา 2 วิธี
-    sparse_results = self.sparse_search(query, k=k*2)  # 10 docs
-    dense_results = self.dense_search(query, k=k*2)    # 10 docs
+    sparse_results = self.sparse_search(query, k=k*4)  # 20 docs
+    dense_results = self.dense_search(query, k=k*4)    # 20 docs
     
     # 2. RRF fusion
     rankings = [sparse_results, dense_results]
