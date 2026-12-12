@@ -49,6 +49,8 @@ export OPENROUTER_API_KEY='your_api_key_here'
 # 5. ไม่ต้องติดตั้งอะไรเพิ่ม: รันครั้งแรกโค้ดจะดาวน์โหลดโมเดล BAAI/bge-m3 จาก Hugging Face เอง (หลาย GB ใช้เวลาตามความเร็วเน็ต)
 
 # 6. การนำเข้าเอกสาร
+# รันซ้ำได้ ข้อมูลไม่ซ้ำ เพราะเขียนทับชิ้นเดิม ถ้าต้องการล้างแล้วเริ่มใหม่ ให้ลบ index ทั้งสองชุดก่อน:
+#   curl -X DELETE "localhost:9200/anthropic-vector-index,anthropic-bm25-index"
 python authenticRAG.py
 ```
 
