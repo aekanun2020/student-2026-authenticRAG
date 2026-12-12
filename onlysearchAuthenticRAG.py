@@ -200,7 +200,7 @@ class AuthenticSearchRAG:
         answer = self.generate_response(question, truncated_context)
         return {"question": question, "answer": answer, "results": search_results}
 
-    def generate_response(self, question, context="", max_tokens=1000):
+    def generate_response(self, question, context="", max_tokens=2000):
         """สร้างคำตอบจากคำถามและ context"""
         if not context:
             prompt = f"""You are a question answering assistant. Answer the question as truthful and helpful as possible.
